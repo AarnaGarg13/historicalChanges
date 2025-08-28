@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Virtual Museum - Medieval Era</title>
+    <!-- A-Frame Library -->
+    <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
+  </head>
+  <body>
+    <a-scene>
+      <!-- Sky background -->
+      <a-sky color="#88ccee"></a-sky>
+
+      <!-- Ground -->
+      <a-plane rotation="-90 0 0" width="30" height="30" color="#7BC8A4"></a-plane>
+
+      <!-- A 3D castle model (replace with your own .glb/.gltf if you have) -->
+      <a-entity 
+        gltf-model="https://cdn.aframe.io/test-models/models/gltf/Castle/Castle.gltf" 
+        scale="3 3 3" 
+        position="0 0 -5">
+      </a-entity>
+
+      <!-- Info text -->
+      <a-text value="Welcome to the Medieval Era Exhibit" 
+              position="-2 2 -3" 
+              color="black" 
+              width="6">
+      </a-text>
+
+      <!-- Example object: a sword -->
+      <a-box position="2 1 -4" rotation="0 45 0" color="#8B0000" depth="0.1" height="1" width="0.2"></a-box>
+
+      <!-- Camera (for VR look around) -->
+      <a-entity camera look-controls wasd-controls></a-entity>
+    </a-scene>
+  </body>
+</html>
